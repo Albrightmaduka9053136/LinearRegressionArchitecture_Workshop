@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Lab 1: Streaming Data for Predictive Maintenance with Linear Regression–Based Alerts
 # Repository: lab_1_streaming_data_for_predictive_maintenance_with_linear_regression
 # Title: Predictive Maintenance Pipeline
@@ -122,3 +123,6 @@ train_residuals.csv
 - Compute residuals, thresholds, and events
 - Render plots and dashboards
 * Review CSV outputs in artifacts/ and plots in artifacts/plots/.
+=======
+# LinearRegressionArchitecture_Workshop
+>>>>>>> 89adbd6320bb2f7288c34375d61caaf01148cee3
